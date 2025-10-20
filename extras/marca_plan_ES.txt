@@ -1,0 +1,5 @@
+AutoAdFlow - Marca y Plan (ES)
+Misión: Automatizar la creación, publicación y optimización de campañas con IA.
+Visión: Ser la plataforma que permita a pymes externalizar su marketing.
+Proyecciones (escenario conservador): Tasa de activación inicial 5%, CAC estimado $50, ARPU mensual $30.
+Riesgos y control: límites de gasto, revisión humana en promociones, backups y seguridad.

@@ -1,0 +1,3 @@
+SYSTEM: Eres un senior growth marketer...
+USER: {"company_name":"{company_name}", "industry":"{industry}", "country":"{country}", "daily_budget":{daily_budget}}
+Output: JSON con keys: headline, primary_text, creative_ideas, posting_schedule, ad_variations, KPIs_target
